@@ -31,6 +31,150 @@ st.set_page_config(
     layout="wide"
 )
 
+# ---------------------------------
+# CUSTOM APPLICATION THEME
+# ---------------------------------
+
+st.markdown("""
+<style>
+
+/* Main background */
+.stApp {
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(0, 190, 180, 0.13),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(0, 130, 220, 0.12),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #071827 0%,
+            #0B2538 50%,
+            #102E43 100%
+        );
+    color: #EAF6FF;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Header */
+h1 {
+    color: #F0FAFF !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #62E6D5 !important;
+    font-weight: 700 !important;
+}
+
+/* Normal text */
+p, label, span {
+    color: #D5E7F2;
+}
+
+/* Text input areas */
+.stTextArea textarea {
+    background-color: #102F45 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #276078 !important;
+    border-radius: 12px !important;
+}
+
+.stTextArea textarea:focus {
+    border: 1px solid #36D6C3 !important;
+    box-shadow: 0 0 8px rgba(54, 214, 195, 0.25);
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(
+        90deg,
+        #00AFA5,
+        #087FCE
+    ) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    transition: 0.3s ease;
+}
+
+.stButton button:hover {
+    background: linear-gradient(
+        90deg,
+        #00C9B8,
+        #149BEE
+    ) !important;
+    box-shadow: 0 0 18px rgba(0, 201, 184, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: rgba(18, 54, 75, 0.75);
+    border: 1px solid #24546A;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"] {
+    color: #53E5D0 !important;
+    font-weight: 800;
+}
+
+/* Horizontal divider */
+hr {
+    border-color: #28536A !important;
+}
+
+/* File uploader */
+div[data-testid="stFileUploader"] {
+    background: rgba(17, 53, 73, 0.7);
+    border: 1px dashed #38BDB7;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #28566C;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Radio buttons */
+.stRadio label {
+    color: #DDF7F5 !important;
+}
+
+/* Top toolbar */
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+/* Download buttons */
+.stDownloadButton button {
+    background: #123D52 !important;
+    color: #67E7D5 !important;
+    border: 1px solid #299E9C !important;
+    border-radius: 9px !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
 
 # -------------------------------
 # APPLICATION HEADER
